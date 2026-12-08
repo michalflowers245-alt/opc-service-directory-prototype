@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Local environment and editor files
+.env*
+.DS_Store
+*.pem
+.agents/
+.codex/
+
+# Logs and local scratch data
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+outputs/
+work/
